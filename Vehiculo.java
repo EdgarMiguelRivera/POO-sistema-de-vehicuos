@@ -7,12 +7,11 @@ public class Vehiculo {
 
     public static int totalVehiculos = 0;
 
-    // Constructor vacío
     public Vehiculo() {
         totalVehiculos++;
     }
 
-    // Constructor con parámetros
+
     public Vehiculo(String marca, String modelo, int anio, double precio) {
         this.marca = marca;
         this.modelo = modelo;
@@ -21,7 +20,6 @@ public class Vehiculo {
         totalVehiculos++;
     }
 
-    // Métodos
     public void mostrarInfo() {
         System.out.println("Marca: " + marca);
         System.out.println("Modelo: " + modelo);
@@ -38,7 +36,6 @@ public class Vehiculo {
         System.out.println("Descuento aplicado. Nuevo precio: " + precio);
     }
 
-    // Getters y Setters
     public String getMarca() {
         return marca;
     }
